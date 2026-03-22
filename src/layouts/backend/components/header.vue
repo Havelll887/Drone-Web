@@ -45,8 +45,9 @@ const outLogin = () => {
 }
 
 const handleGISClick = () => {
-    // window.open('https://gis.baidu.com', '_blank')
-    console.log('handleGISClick')
+    // router.push({ name: 'gismap' })
+    const { href } = router.resolve({ name: 'gismap' })
+    window.open(href, '_blank')
 }
 </script>
 

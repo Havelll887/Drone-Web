@@ -2,7 +2,7 @@
     <el-dialog v-model="visible" title="激活授权" width="450px" :close-on-click-modal="false" :close-on-press-escape="false" :show-close="allowClose">
         <div class="license-activate">
             <div class="activate-header">
-                <img src="/@/assets/logo.png" alt="Logo" class="logo" />
+                <!-- <img src="/@/assets/logo.png" alt="Logo" class="logo" /> -->
                 <h3>DRONE 飞控系统</h3>
                 <p>请输入授权密钥激活系统</p>
             </div>

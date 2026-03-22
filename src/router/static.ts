@@ -24,11 +24,7 @@ const staticRoutes: Array<RouteRecordRaw> = [
     {
         // 根路径，默认展示登录页
         path: '/',
-        name: '/',
-        component: () => import('/@/views/backend/login.vue'),
-        meta: {
-            title: pageTitle('home'),
-        },
+        redirect: adminBaseRoutePath + '/login',
     },
     {
         // 管理员登录页 - 不放在 adminBaseRoute.children 因为登录页不需要使用后台的布局
@@ -48,6 +44,14 @@ const staticRoutes: Array<RouteRecordRaw> = [
     //         title: pageTitle('userLogin'),
     //     },
     // },
+    {
+        path: '/gismap',
+        name: 'gismap',
+        component: () => import('/@/views/visual/GisMap.vue'),
+        meta: {
+            title: 'GIS 地图',
+        },
+    },
     {
         // 未匹配到任何路由时，重定向到 404
         path: '/:path(.*)*',
